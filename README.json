@@ -21,7 +21,7 @@
                 "open_issues": 76,
                 "owner": "pmndrs",
                 "repo": "react-spring",
-                "stars": 29358,
+                "stars": 29359,
                 "topics": [
                   "animation-library",
                   "react",
@@ -48,7 +48,7 @@
                 "open_issues": 192,
                 "owner": "chenglou",
                 "repo": "react-motion",
-                "stars": 21911,
+                "stars": 21912,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:45:46.993Z"
@@ -338,10 +338,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T15:26:59Z",
-                "open_issues": 195,
+                "open_issues": 194,
                 "owner": "remix-run",
                 "repo": "react-router",
-                "stars": 56659,
+                "stars": 56655,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:45:46.993Z"
@@ -369,7 +369,7 @@
                 "open_issues": 842,
                 "owner": "jaredpalmer",
                 "repo": "formik",
-                "stars": 34291,
+                "stars": 34292,
                 "topics": [
                   "form",
                   "formik",
@@ -400,7 +400,7 @@
                 "open_issues": 379,
                 "owner": "final-form",
                 "repo": "react-final-form",
-                "stars": 7431,
+                "stars": 7430,
                 "topics": [
                   "asynchronous",
                   "form",
@@ -426,11 +426,11 @@
                 "id": 75044525,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T10:47:22Z",
-                "open_issues": 231,
+                "last_commit": "2026-11-30T03:50:19Z",
+                "open_issues": 232,
                 "owner": "TanStack",
                 "repo": "form",
-                "stars": 6777,
+                "stars": 6776,
                 "topics": [
                   "angular",
                   "form",
@@ -735,7 +735,7 @@
                 "open_issues": 35,
                 "owner": "urql-graphql",
                 "repo": "urql",
-                "stars": 8988,
+                "stars": 8990,
                 "topics": [
                   "complex-apps",
                   "exchange",
@@ -810,7 +810,7 @@
                 "id": 127461319,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T01:59:15Z",
+                "last_commit": "2026-11-29T18:47:50Z",
                 "open_issues": 6,
                 "owner": "diegohaz",
                 "repo": "constate",
@@ -1948,7 +1948,7 @@
                 "id": 113911575,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T04:39:01Z",
+                "last_commit": "2026-11-29T14:47:36Z",
                 "open_issues": 1,
                 "owner": "wKovacs64",
                 "repo": "react-native-responsive-image-view",
@@ -1974,7 +1974,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T11:17:58.401Z",
+    "last_updated": "2026-11-30T12:44:18.584Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of React components with render props",

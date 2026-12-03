@@ -17,11 +17,11 @@
                 "id": 124257233,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T07:56:14Z",
-                "open_issues": 66,
+                "last_commit": "2026-12-02T20:59:46Z",
+                "open_issues": 72,
                 "owner": "pmndrs",
                 "repo": "react-spring",
-                "stars": 29359,
+                "stars": 29366,
                 "topics": [
                   "animation-library",
                   "react",
@@ -48,7 +48,7 @@
                 "open_issues": 192,
                 "owner": "chenglou",
                 "repo": "react-motion",
-                "stars": 21912,
+                "stars": 21913,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:45:46.993Z"
@@ -100,7 +100,7 @@
                 "open_issues": 27,
                 "owner": "brunnolou",
                 "repo": "react-morph",
-                "stars": 2545,
+                "stars": 2546,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:45:46.993Z"
@@ -341,7 +341,7 @@
                 "open_issues": 194,
                 "owner": "remix-run",
                 "repo": "react-router",
-                "stars": 56659,
+                "stars": 56660,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:45:46.993Z"
@@ -369,7 +369,7 @@
                 "open_issues": 842,
                 "owner": "jaredpalmer",
                 "repo": "formik",
-                "stars": 34292,
+                "stars": 34295,
                 "topics": [
                   "form",
                   "formik",
@@ -430,7 +430,7 @@
                 "open_issues": 233,
                 "owner": "TanStack",
                 "repo": "form",
-                "stars": 6776,
+                "stars": 6777,
                 "topics": [
                   "angular",
                   "form",
@@ -572,7 +572,7 @@
                 "open_issues": 56,
                 "owner": "downshift-js",
                 "repo": "downshift",
-                "stars": 12307,
+                "stars": 12308,
                 "topics": [
                   "accessible",
                   "autocomplete",
@@ -731,11 +731,11 @@
                 "id": 118695306,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-20T07:24:36Z",
-                "open_issues": 36,
+                "last_commit": "2026-12-02T19:41:57Z",
+                "open_issues": 40,
                 "owner": "urql-graphql",
                 "repo": "urql",
-                "stars": 8990,
+                "stars": 8991,
                 "topics": [
                   "complex-apps",
                   "exchange",
@@ -787,7 +787,7 @@
                 "open_issues": 205,
                 "owner": "apollographql",
                 "repo": "react-apollo",
-                "stars": 6787,
+                "stars": 6786,
                 "topics": [
                   "apollo",
                   "graphql",
@@ -810,8 +810,8 @@
                 "id": 127461319,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T11:33:08Z",
-                "open_issues": 7,
+                "last_commit": "2026-12-02T21:08:48Z",
+                "open_issues": 6,
                 "owner": "diegohaz",
                 "repo": "constate",
                 "stars": 4004,
@@ -1300,7 +1300,7 @@
                 "open_issues": 26,
                 "owner": "FormidableLabs",
                 "repo": "nuka-carousel",
-                "stars": 3097,
+                "stars": 3096,
                 "topics": [
                   "carousel",
                   "javascript",
@@ -1489,7 +1489,7 @@
                 "open_issues": 5,
                 "owner": "thebuilder",
                 "repo": "react-intersection-observer",
-                "stars": 5540,
+                "stars": 5541,
                 "topics": [
                   "hook",
                   "hooks",
@@ -1974,7 +1974,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T20:13:09.066Z",
+    "last_updated": "2026-12-03T01:23:45.428Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of React components with render props",
